@@ -1,3 +1,6 @@
 .env
 .venv
 data
+# Arquivos temporários do Python
+__pycache__/
+*.py[cod]
