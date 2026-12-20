@@ -89,17 +89,20 @@ def salvar_parquet(df: pd.DataFrame, caminho: str):
 
 
 
+df = transformar_partidas()
+print(df.columns)
 
+df_times = transformar_times()
+print(df_times.columns)
 
 
 #if __name__ == "__main__":
    # df = transformar_partidas()
     #caminho_partidas = "data/prata/partidas/partidas_silver.parquet"
     #salvar_parquet(df, caminho_partidas)
-    df_times = transformar_times()
-    caminho_times = "data/prata/times/times_silver.parquet"
-    salvar_parquet(df_times,caminho_times)
-
-df = pd.read_parquet("data/prata/times/times_silver.parquet")
-print(df.dtypes)
-df.shape()
+    #df_times = transformar_times()
+    #caminho_times = "data/prata/times/times_silver.parquet"
+    #salvar_parquet(df_times,caminho_times)
+    #df = pd.read_parquet("data/prata/times/times_silver.parquet")
+    #print(df.dtypes)
+    #print(df.shape())
