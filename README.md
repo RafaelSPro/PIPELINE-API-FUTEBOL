@@ -1,7 +1,5 @@
 # Projeto Pipeline API Futebol
 
-# Pipeline API Futebol
-
 Projeto de Engenharia de Dados desenvolvido para extrair, armazenar, transformar e validar dados do Campeonato Brasileiro Série A 2026, utilizando a API Football-Data.org.
 
 O objetivo é construir um pipeline de dados utilizando inicialmente um ambiente local, com possibilidade de integração futura com o Google Cloud Platform (GCP).
